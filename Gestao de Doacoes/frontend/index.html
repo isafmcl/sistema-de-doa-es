@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sistema de Doações</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Sistema de Controle de Doações</h1>
+
+  <form id="form">
+    <input type="text" id="nome" placeholder="Nome do doador" required />
+    <input type="text" id="item" placeholder="Item doado" required />
+    <input type="number" id="quantidade" placeholder="Quantidade" required />
+    <button type="submit">Cadastrar</button>
+  </form>
+
+  <h2>Lista de Doações</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Doador</th>
+        <th>Item</th>
+        <th>Quantidade</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+    <tbody id="lista"></tbody>
+  </table>
+
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <h2>Editar Doação</h2>
+
+      <input type="hidden" id="edit-id">
+
+      <input type="text" id="edit-nome" placeholder="Nome do doador" />
+      <input type="text" id="edit-item" placeholder="Item doado" />
+      <input type="number" id="edit-quantidade" placeholder="Quantidade" />
+
+      <button id="salvar">Salvar</button>
+      <button id="fechar">Fechar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
